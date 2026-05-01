@@ -1,0 +1,114 @@
+[gd_scene load_steps=21 format=3 uid="uid://dl1af0v5g872j"]
+
+[ext_resource type="Script" uid="uid://dtkel08rws5mg" path="res://entity/player/player_controller.gd" id="1_ltvlg"]
+[ext_resource type="PackedScene" uid="uid://cnmp30sqj5nhc" path="res://assets/boxman/FarkTard.glb" id="2_ltvlg"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vd578"]
+
+[sub_resource type="SystemFont" id="SystemFont_ltvlg"]
+font_names = PackedStringArray("IBM Plex Mono")
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ltvlg"]
+animation = &"Fall"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ln1w4"]
+animation = &"Idle"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_0vyau"]
+animation = &"Jump"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_2omc0"]
+animation = &"Run"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_sri1c"]
+animation = &"Walk"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_7rqbd"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_puifu"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_eoogs"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_b8wwo"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_bai32"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_p76vw"]
+switch_mode = 2
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_bk538"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_atd6c"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_5qmve"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_yhxb4"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_328rb"]
+states/Fall/node = SubResource("AnimationNodeAnimation_ltvlg")
+states/Fall/position = Vector2(583, 383)
+states/Idle/node = SubResource("AnimationNodeAnimation_ln1w4")
+states/Idle/position = Vector2(323, 152)
+states/Jump/node = SubResource("AnimationNodeAnimation_0vyau")
+states/Jump/position = Vector2(822, 241)
+states/Run/node = SubResource("AnimationNodeAnimation_2omc0")
+states/Run/position = Vector2(480, 229)
+states/Start/position = Vector2(299, 49)
+states/Walk/node = SubResource("AnimationNodeAnimation_sri1c")
+states/Walk/position = Vector2(610, 89)
+transitions = ["Start", "Idle", SubResource("AnimationNodeStateMachineTransition_7rqbd"), "Idle", "Walk", SubResource("AnimationNodeStateMachineTransition_puifu"), "Run", "Jump", SubResource("AnimationNodeStateMachineTransition_eoogs"), "Walk", "Jump", SubResource("AnimationNodeStateMachineTransition_b8wwo"), "Fall", "Run", SubResource("AnimationNodeStateMachineTransition_bai32"), "Jump", "Fall", SubResource("AnimationNodeStateMachineTransition_p76vw"), "Run", "Idle", SubResource("AnimationNodeStateMachineTransition_bk538"), "Run", "Walk", SubResource("AnimationNodeStateMachineTransition_atd6c"), "Walk", "Run", SubResource("AnimationNodeStateMachineTransition_5qmve"), "Fall", "Walk", SubResource("AnimationNodeStateMachineTransition_yhxb4")]
+graph_offset = Vector2(73, 0)
+
+[node name="CharacterBody3D" type="CharacterBody3D"]
+script = ExtResource("1_ltvlg")
+
+[node name="InteractionRay" type="RayCast3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.26314, -0.169437)
+target_position = Vector3(0, 0, -1)
+
+[node name="CameraPivot" type="Node3D" parent="." groups=["PlayerCameraPivot"]]
+
+[node name="VisualComponent" type="Node3D" parent="."]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0, 0)
+
+[node name="FarkTard" parent="VisualComponent" instance=ExtResource("2_ltvlg")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_vd578")
+
+[node name="Label" type="Label" parent="."]
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_fonts/font = SubResource("SystemFont_ltvlg")
+
+[node name="AnimationTree" type="AnimationTree" parent="."]
+root_node = NodePath("../VisualComponent/FarkTard")
+tree_root = SubResource("AnimationNodeStateMachine_328rb")
+anim_player = NodePath("../VisualComponent/FarkTard/AnimationPlayer")
+
+[node name="Sound" type="Node3D" parent="."]
+
+[node name="StepSound" type="AudioStreamPlayer3D" parent="Sound"]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0, 0)
+
+[node name="JumpSound" type="AudioStreamPlayer3D" parent="Sound"]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0, 0)
+
+[node name="LandSound" type="AudioStreamPlayer3D" parent="Sound"]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0, 0)
+
+[node name="GrabSound" type="AudioStreamPlayer3D" parent="Sound"]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0, 0)
+
+[editable path="VisualComponent/FarkTard"]

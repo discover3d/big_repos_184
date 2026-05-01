@@ -1,0 +1,87 @@
+[gd_scene load_steps=11 format=3 uid="uid://b2nprkec1ovmv"]
+
+[ext_resource type="PackedScene" uid="uid://dl1af0v5g872j" path="res://entity/player/character_body_3d.tscn" id="3_1qlfc"]
+[ext_resource type="PackedScene" uid="uid://cpowo20ktiwx8" path="res://assets/level/LevelDesign.tscn" id="4_iv74b"]
+[ext_resource type="PackedScene" uid="uid://w1iymo6toaoq" path="res://assets/level/towers.tscn" id="4_uu4xw"]
+[ext_resource type="Script" uid="uid://cd200oqqqbokr" path="res://scripts/camera_3d.gd" id="4_w2bua"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_6ou05"]
+sky_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
+ground_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
+
+[sub_resource type="Sky" id="Sky_k0mgt"]
+sky_material = SubResource("ProceduralSkyMaterial_6ou05")
+
+[sub_resource type="Environment" id="Environment_njr5j"]
+background_mode = 2
+sky = SubResource("Sky_k0mgt")
+ambient_light_source = 2
+ambient_light_color = Color(0.490354, 0.492221, 0.421888, 1)
+ambient_light_sky_contribution = 0.8
+ambient_light_energy = 0.8
+tonemap_mode = 4
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uu4xw"]
+size = Vector3(20, 1, 20)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hrisd"]
+size = Vector3(20, 20, 1)
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_4xtnr"]
+
+[node name="Node3D" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_njr5j")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.866025, -0.433013, 0.25, 0, 0.5, 0.866025, -0.5, 0.75, -0.433013, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Towers" parent="." instance=ExtResource("4_uu4xw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 38.5434)
+
+[node name="LevelDesign" parent="." instance=ExtResource("4_iv74b")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="LevelDesign" groups=["libsm64_static_surfaces"]]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="LevelDesign/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 40)
+shape = SubResource("BoxShape3D_uu4xw")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="LevelDesign/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, -20)
+shape = SubResource("BoxShape3D_uu4xw")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="LevelDesign/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -20.5, 0)
+shape = SubResource("BoxShape3D_uu4xw")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="LevelDesign/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -20.5, 0)
+shape = SubResource("BoxShape3D_uu4xw")
+
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="LevelDesign/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -10, -10.5)
+shape = SubResource("BoxShape3D_hrisd")
+
+[node name="CollisionShape3D7" type="CollisionShape3D" parent="LevelDesign/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -10, 30.5)
+shape = SubResource("BoxShape3D_hrisd")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="LevelDesign/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -20.5, 20)
+shape = SubResource("BoxShape3D_uu4xw")
+
+[node name="WorldBound" type="StaticBody3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WorldBound"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -25, 0)
+shape = SubResource("WorldBoundaryShape3D_4xtnr")
+
+[node name="CharacterBody3D" parent="." instance=ExtResource("3_1qlfc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16.7517)
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9.87058, 0)
+script = ExtResource("4_w2bua")

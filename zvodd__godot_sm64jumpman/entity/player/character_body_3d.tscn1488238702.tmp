@@ -1,0 +1,78 @@
+[gd_scene load_steps=10 format=3 uid="uid://dl1af0v5g872j"]
+
+[ext_resource type="Script" uid="uid://dxkw4b83odyyr" path="res://entity/player/mario_controller_v3.gd" id="1_ln1w4"]
+[ext_resource type="PackedScene" uid="uid://4y4d2epx8fig" path="res://assets/boxman/boxman.glb" id="2_fb3t6"]
+[ext_resource type="Material" uid="uid://b6lkrhuwxtrta" path="res://assets/boxman/boxman_mat.tres" id="3_ln1w4"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fb3t6"]
+albedo_color = Color(0.352941, 0.443137, 0.270588, 1)
+
+[sub_resource type="PrismMesh" id="PrismMesh_vd578"]
+material = SubResource("StandardMaterial3D_fb3t6")
+size = Vector3(0.5, 0.5, 0.6)
+
+[sub_resource type="SphereMesh" id="SphereMesh_c7tqt"]
+radius = 0.1
+height = 0.2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_iwpo4"]
+albedo_color = Color(0.807881, 0.671731, 0.0928471, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_fb3t6"]
+material = SubResource("StandardMaterial3D_iwpo4")
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_vd578"]
+
+[node name="CharacterBody3D" type="CharacterBody3D"]
+script = ExtResource("1_ln1w4")
+
+[node name="CameraPivot" type="Node3D" parent="." groups=["PlayerCameraPivot"]]
+
+[node name="VisualComponent" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+
+[node name="boxman" parent="VisualComponent" instance=ExtResource("2_fb3t6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
+
+[node name="game_man" parent="VisualComponent/boxman/Armature/Skeleton3D" index="0"]
+surface_material_override/0 = ExtResource("3_ln1w4")
+
+[node name="Hair" type="MeshInstance3D" parent="VisualComponent"]
+transform = Transform3D(1, 0, 0, 0, 0.583275, 0, 0, 0, 0.691815, 0, 1.09436, 0)
+mesh = SubResource("PrismMesh_vd578")
+skeleton = NodePath("../../CameraPivot")
+
+[node name="Hair2" type="MeshInstance3D" parent="VisualComponent"]
+transform = Transform3D(0.771425, 0.37115, 0, -0.636321, 0.449953, 0, 0, 0, 0.691815, 0.149482, 1.03743, 0)
+mesh = SubResource("PrismMesh_vd578")
+skeleton = NodePath("../../CameraPivot")
+
+[node name="Hair3" type="MeshInstance3D" parent="VisualComponent"]
+transform = Transform3D(0.771624, -0.371009, 0, 0.636078, 0.450069, 0, 0, 0, 0.691815, -0.149, 1.037, 0)
+mesh = SubResource("PrismMesh_vd578")
+skeleton = NodePath("../../CameraPivot")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="VisualComponent"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.142374, 0.75781, 0.25152)
+mesh = SubResource("SphereMesh_c7tqt")
+skeleton = NodePath("../Hair")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="VisualComponent"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.161, 0.758184, 0.251087)
+mesh = SubResource("SphereMesh_c7tqt")
+skeleton = NodePath("../Hair")
+
+[node name="Goob" type="MeshInstance3D" parent="VisualComponent"]
+visible = false
+mesh = SubResource("CapsuleMesh_fb3t6")
+skeleton = NodePath("../..")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_vd578")
+
+[node name="Label" type="Label" parent="."]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[editable path="VisualComponent/boxman"]

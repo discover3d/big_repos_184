@@ -1,0 +1,38 @@
+[gd_scene load_steps=2 format=3 uid="uid://mfnarq2emdo2"]
+
+[ext_resource type="PackedScene" uid="uid://4y4d2epx8fig" path="res://assets/boxman/boxman.glb" id="1_vb252"]
+
+[node name="boxman" instance=ExtResource("1_vb252")]
+
+[node name="Skeleton3D" parent="Armature" index="0"]
+bones/1/position = Vector3(5.12079e-21, 1.11128, 1.86689e-08)
+bones/1/rotation = Quaternion(-0.707107, -8.5158e-08, -8.5158e-08, 0.707107)
+bones/2/position = Vector3(0.192497, 0.546249, -0.597981)
+bones/2/rotation = Quaternion(-0.205764, -0.145009, 0.120154, 0.960311)
+bones/3/rotation = Quaternion(2.43567e-07, 0.707107, -0.707107, -2.20655e-07)
+bones/4/position = Vector3(-0.270143, -0.453326, -0.753879)
+bones/4/rotation = Quaternion(-0.741948, 0.0571686, -0.0521561, 0.665976)
+bones/5/position = Vector3(3.6032e-08, -0.440368, -0.486035)
+bones/5/rotation = Quaternion(2.2423e-07, 0.707107, -0.707107, -2.3032e-07)
+bones/6/position = Vector3(0.0110715, 0.00630869, -0.0391125)
+bones/6/rotation = Quaternion(0.107268, 4.69003e-10, 0.0518853, 0.992875)
+bones/7/rotation = Quaternion(0.650727, 0.000634452, 0.0596568, 0.756965)
+bones/8/rotation = Quaternion(0.129481, -0.119411, -0.00122852, 0.984365)
+bones/9/position = Vector3(0.0102112, 0.534968, 0.0292814)
+bones/9/rotation = Quaternion(-0.135706, -0.0526952, 0.0014027, 0.989346)
+bones/10/rotation = Quaternion(-0.715002, -0.159165, -0.00172992, 0.680761)
+bones/11/rotation = Quaternion(0.565427, 7.04106e-09, 6.229e-08, 0.824798)
+bones/12/rotation = Quaternion(-0.974243, 0.138974, -0.038082, 0.173455)
+bones/13/rotation = Quaternion(0.384564, -9.77314e-10, -2.95322e-08, 0.923098)
+bones/14/position = Vector3(0.527889, 0.00803875, 0.790989)
+bones/14/rotation = Quaternion(-0.774072, 0.0590944, -0.207732, 0.59512)
+bones/15/rotation = Quaternion(-0.508624, 6.69761e-08, 1.02864e-07, 0.860989)
+bones/16/position = Vector3(-0.520107, 0.00748966, 0.800135)
+bones/16/rotation = Quaternion(-0.142329, 0.00683401, 0.126847, 0.981634)
+bones/17/rotation = Quaternion(-0.631369, -5.07476e-08, -1.27207e-07, 0.775483)
+bones/18/position = Vector3(0.477613, -0.522953, 0.25656)
+bones/18/rotation = Quaternion(-0.96891, 0.189152, -0.111998, 0.113541)
+bones/19/position = Vector3(1.95665e-07, -0.440368, 0.486035)
+bones/20/position = Vector3(-0.642189, 0.373363, 0.240033)
+bones/20/rotation = Quaternion(-0.678025, -0.0677652, 0.0469712, 0.7304)
+bones/21/position = Vector3(-2.60683e-07, -0.440368, 0.486035)

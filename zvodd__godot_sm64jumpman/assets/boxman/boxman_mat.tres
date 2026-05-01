@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://b6lkrhuwxtrta"]
+
+[ext_resource type="Material" uid="uid://bbwo2rqey7wuv" path="res://assets/boxman/seethrough_pass.tres" id="1_e3560"]
+
+[resource]
+next_pass = ExtResource("1_e3560")
+transparency = 4
+depth_draw_mode = 1
+albedo_color = Color(0.729412, 0.705882, 0.941176, 1)

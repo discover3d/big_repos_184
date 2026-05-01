@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://ylg0o0aiunap"]
+
+[ext_resource type="Texture2D" uid="uid://bf8eishdenko4" path="res://assets/texture_materials/Bricks_08-256x256.png" id="1_8fs4l"]
+
+[resource]
+resource_name = "MatPlatform"
+albedo_color = Color(0.576528, 0.374008, 0.35689, 1)
+albedo_texture = ExtResource("1_8fs4l")
+roughness = 0.5
+uv1_scale = Vector3(0.1, 0.1, 0.1)
+uv1_triplanar = true
+uv1_world_triplanar = true

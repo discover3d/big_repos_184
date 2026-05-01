@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://dh8oudvwijoxp"]
+
+[ext_resource type="Texture2D" uid="uid://drs4dinf35klh" path="res://assets/texture_materials/Bricks_24-256x256.png" id="1_sgqpy"]
+
+[resource]
+resource_name = "Material"
+albedo_texture = ExtResource("1_sgqpy")
+uv1_scale = Vector3(0.1, 0.1, 0.1)
+uv1_triplanar = true
+uv1_world_triplanar = true

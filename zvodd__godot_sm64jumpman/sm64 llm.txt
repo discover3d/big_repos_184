@@ -1,0 +1,56 @@
+Write an article outlining the architecture of the SM64 character controller.
+
+Produce and overview graph of the call function flow and structure.
+
+Ideftify the reasonposibliies of the outer and inner parts of the common call graph strcture - where does collision dection happn, where does position update happen, where do effects on external object happen, when do animation updates and sound event happen. All with in the context of the genralised call tree architechture of the SM64 chracter controller aritechture.
+
+Identify the state machine and its sub_frame iteration design.
+Identify the common structure how the sate flow through a call tree of similiarly scoped functions.
+
+Identify the catagorised "action" state graphs, e.g. actions_air_bourne, actions_moving, actions_stationary, actions_object
+
+e.g.
+```pseudo-callgraph
+execute_mario_action ->
+  // "stationary" is the action type, in gMarioState.action masked with ACT_GROUP_MASK
+  // there is a STATIONARY, MOVING, AIRBORNE, SUBMERGED, CUTSCENE, AUTOMATIC, OBJECT
+  mario_execute_stationary_action() : case ACT_XXX - >
+    act_waking_up() ->
+      stationary_ground_step()
+      set_mario_animation()
+      // returns "cancel" bool
+    act_xxxx() // returns "cancel" bool
+      
+```
+
+Identy the sub-frame "step" updates and it common aritechture
+
+e.g.
+```pseudo-callgraph
+stationary_ground_step() [->
+  mario_update_moving_sand() | -> mario_update_windy_ground() ] ->
+    perform_ground_step() ->
+      perform_ground_quarter_step()
+      // return stepResult
+```
+
+
+Use the following provided excerpts from the SM64 source code to analyse and write an article detailing the outline and archtecture of the statemachine and actions system and the subframe processing that occur within.
+Focus on explaing the shape of the typical call graph and what and how resposibiblities are carried out at the various depth levels of this common call tree.
+
+
+// ---
+
+Write a Godot 4 Gd Script that impliments a character controller, based on this analysis of the SM64 controller.
+
+Please make a MVP implimentation with bare minimum states and actions, with commented areas for expansion. But DO NOT SKIP on the overall architecture, that is the crucial part that must be maintained to allow for further expansion into a more complete characer controller.
+
+Do include an outline of the Godot Node tree that will be used.
+
+Do consider the call graph and resposibilities within and and what depth they should be handled.
+
+The MVP GdScript reimplementation should handle basic ground movement, running and sliding, jumping and long jump, idle and moving from idle, object grabbing. Also remove replace any uses of the word "mario" with "player" or other suitable identifier.
+
+Please work carefully to create a well structured outline for a robust character controller based on the analysed architecture.
+
+You are invigorated to do your best work. It will be precise, meticulous, conscientious and exemplary.

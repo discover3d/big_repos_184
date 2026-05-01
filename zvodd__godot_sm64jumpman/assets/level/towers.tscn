@@ -1,0 +1,387 @@
+[gd_scene load_steps=18 format=4 uid="uid://w1iymo6toaoq"]
+
+[ext_resource type="PackedScene" uid="uid://dwp8irclie47n" path="res://assets/level/towers.gltf" id="1_l5t80"]
+[ext_resource type="Material" uid="uid://ylg0o0aiunap" path="res://assets/level/MatPlatform.tres" id="2_1i0u3"]
+[ext_resource type="Material" uid="uid://dh8oudvwijoxp" path="res://assets/level/MatLevel.tres" id="3_2kn40"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_utpsq"]
+resource_name = "MatTower"
+cull_mode = 2
+albedo_color = Color(0.906332, 0.906332, 0.906332, 1)
+roughness = 0.5
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_oigja"]
+_surfaces = [{
+"aabb": AABB(-0.694445, -6.48476e-07, -1.91342, 1.38889, 5, 3.82683),
+"format": 34896613377,
+"index_count": 30,
+"index_data": PackedByteArray("AAABAAIAAgABAAMAAgADAAQAAAAFAAEABgAFAAAABwADAAEABAADAAcABwABAAUABAAHAAYABgAHAAUA"),
+"name": "MatTower",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("//8AAP7/AAD+////AAAAAP//AAAAAAAAAAD//wAAAAAAAAAAAAAAAP7//v///wAAAAAAAP7/AAAAAP7///8AAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_ik76h"]
+resource_name = "towers_Cylinder_006"
+_surfaces = [{
+"aabb": AABB(-0.694445, -6.48476e-07, -1.91342, 1.38889, 5, 3.82683),
+"attribute_data": PackedByteArray("AYBPXizkoAABgKAALORPXizkT4D///7d//9PgCzk/t0BgP7dLORPgAGAT4As5P7dAYBPgCzkT14BgE9eLORPgAGA//8s5P7dAYD+3Szk//8="),
+"format": 34896613399,
+"index_count": 30,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEA"),
+"material": SubResource("StandardMaterial3D_utpsq"),
+"name": "MatTower",
+"primitive": 3,
+"uv_scale": Vector4(2.55418, 2.73092, 0, 0),
+"vertex_count": 20,
+"vertex_data": PackedByteArray("//8AAP7/qir+////AACqKv//AAAAAKoq/v/+////qioAAP7/////P/7///8AAP8//v/+/////z8AAP//AAD/PwAAAAAAAKoqAAD+////qioAAAAA/v+qKgAA//8AAKoqAAAAAP7//z/+//7/////P///AAD+//8/AAD+/////z///wAAAAAAAAAA//8AAAAAAAAAAAAAAAD+////AAAAAKoqqiqqKqoqqiqqKqoqqir///9/////f////3////9/VNVU1VTVVNVU1VTVVNVU1f//////////////////////v/+//7//v/+//7//v/+/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_oigja")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_l5t80"]
+size = Vector3(0.2778, 1, 0.7654)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_1i0u3"]
+points = PackedVector3Array(0.694309, 4.99951, 1.91342, -0.694445, 4.99951, 1.91342, 0.694445, -6.48476e-07, 1.91304, 0.694309, 4.99951, -1.91342, -0.694445, 4.99951, -1.91342, -0.694445, -6.48476e-07, 1.91304, 0.694445, -6.48476e-07, -1.91342, -0.694445, -6.48476e-07, -1.91342)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_2kn40"]
+points = PackedVector3Array(0.694309, 4.99951, 1.91342, -0.694445, 4.99951, 1.91342, 0.694445, -6.48476e-07, 1.91304, 0.694309, 4.99951, -1.91342, -0.694445, 4.99951, -1.91342, -0.694445, -6.48476e-07, 1.91304, 0.694445, -6.48476e-07, -1.91342, -0.694445, -6.48476e-07, -1.91342)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_72yem"]
+points = PackedVector3Array(0.694309, 4.99951, 1.91342, -0.694445, 4.99951, 1.91342, 0.694445, -6.48476e-07, 1.91304, 0.694309, 4.99951, -1.91342, -0.694445, 4.99951, -1.91342, -0.694445, -6.48476e-07, 1.91304, 0.694445, -6.48476e-07, -1.91342, -0.694445, -6.48476e-07, -1.91342)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_o8oxy"]
+points = PackedVector3Array(0.694309, 4.99951, 1.91342, -0.694445, 4.99951, 1.91342, 0.694445, -6.48476e-07, 1.91304, 0.694309, 4.99951, -1.91342, -0.694445, 4.99951, -1.91342, -0.694445, -6.48476e-07, 1.91304, 0.694445, -6.48476e-07, -1.91342, -0.694445, -6.48476e-07, -1.91342)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_54on5"]
+points = PackedVector3Array(0.694309, 4.99951, 1.91342, -0.694445, 4.99951, 1.91342, 0.694445, -6.48476e-07, 1.91304, 0.694309, 4.99951, -1.91342, -0.694445, 4.99951, -1.91342, -0.694445, -6.48476e-07, 1.91304, 0.694445, -6.48476e-07, -1.91342, -0.694445, -6.48476e-07, -1.91342)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_dpiio"]
+points = PackedVector3Array(0.694309, 4.99951, 1.91342, -0.694445, 4.99951, 1.91342, 0.694445, -6.48476e-07, 1.91304, 0.694309, 4.99951, -1.91342, -0.694445, 4.99951, -1.91342, -0.694445, -6.48476e-07, 1.91304, 0.694445, -6.48476e-07, -1.91342, -0.694445, -6.48476e-07, -1.91342)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_oju1i"]
+points = PackedVector3Array(0.694309, 4.99951, 1.91342, -0.694445, 4.99951, 1.91342, 0.694445, -6.48476e-07, 1.91304, 0.694309, 4.99951, -1.91342, -0.694445, 4.99951, -1.91342, -0.694445, -6.48476e-07, 1.91304, 0.694445, -6.48476e-07, -1.91342, -0.694445, -6.48476e-07, -1.91342)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_52r1a"]
+_surfaces = [{
+"aabb": AABB(-4.6194, 0, -4.6194, 9.2388, 25, 9.2388),
+"format": 34896613377,
+"index_count": 900,
+"index_data": PackedByteArray("QgAGAAIAAwACAAYAQgBDAAYAQwADAAYARABCAAIARQBDAEIARAACABEAAgAPABEAAwAPAAIARgBEABEARgARAA8ARwBCAEQARwBFAEIASABEAEYASABHAEQASQBGAA8ASgBIAEYASgBGAEkASQAPAAQAFABIAEoAEgBHAEgAFAASAEgADwAIAAQADwADAAgASwBJAAQASwAEAAgACAADAAoATABJAEsATABKAEkAIwBLAAgAIwAIAAoAIgAKAAMAIgAjAAoAQwAiAAMAJABLACMAJABMAEsACwAjACIACwAkACMATQAiAEMATQALACIARQBNAEMATgAkAAsATwBMACQATgBPACQATwBQAEwAUABKAEwAUAAUAEoAUQALAE0AUQBOAAsAUgBRAE0AUgBNAEUAUwBOAFEAKABSAEUAKABFAEcAEgAoAEcAVABRAFIAVABTAFEAVQBSACgAVQBUAFIAKQAoABIAKQBVACgAVgApABIAVgASABQAFQBVACkAVwApAFYAVwAVACkAWABWABQAWAAUAFAAEABXAFYAEABWAFgAFQBZAFUAWQBUAFUAWgBYAFAAWgBQAE8AJgAQAFgAJgBYAFoAWQBbAFQAWwBTAFQAXABaAE8AXABPAE4AUwBcAE4AJQBaAFwAJQAmAFoAXQBcAFMAXQAlAFwAWwBdAFMAXgAmACUAXwAlAF0AXwBeACUAYABfAF0AYABdAFsADABeAF8AYQBgAFsAYQBbAFkAYgBfAGAAYgAMAF8AYwBgAGEAYwBiAGAAKwBhAFkAKwBZABUAFwBjAGEAFwBhACsAEwBiAGMALgBjABcALgATAGMAFgArABUAFgAVAFcAZAAXACsAZAArABYALAAuABcALAAXAGQALQAWAFcALQBXABAALwBkABYALwAWAC0AMAAsAGQAMABkAC8AZQAtABAAZQAQACYAXgBlACYADgAtAGUADgAvAC0AZgBlAF4AZgAOAGUADABmAF4AZwAvAA4AZwAwAC8AaAAOAGYAaABnAA4AaQBmAAwAaQBoAGYAagBpAAwAagAMAGIAEwBqAGIAawBpAGoAbABqABMAbABrAGoAbQBoAGkAawBtAGkAbQAnAGgAJwBnAGgAbgBtAGsAJwAxAGcAMQAwAGcAbwAnAG0AbgBvAG0AMgAxACcAbwAyACcAMQBwADAAcAAsADAAMgAFADEABQBwADEAcABxACwAcQAuACwABQByAHAAcgBxAHAAcQAbAC4AGwATAC4AGwBsABMAcwAbAHEAcgBzAHEAHQBsABsAcwAdABsAHQB0AGwAdABrAGwAdABuAGsAQQB0AB0AOwBuAHQAQQA7AHQAOwB1AG4AdQBvAG4AHAAdAHMAHABBAB0AIQAcAHMAIQBzAHIAdgBBABwANgAcACEANgB2ABwAMwAhAHIAMwByAAUANQA2ACEANQAhADMAdgBAAEEAQAA7AEEAdwAzAAUAdwAFADIAeAA1ADMAeAAzAHcAQAB5ADsAeQB1ADsAGAB3ADIAGAAyAG8AdQAYAG8AegB3ABgAegB4AHcAewAYAHUAewB6ABgAeQB7AHUAfAB4AHoAKgB6AHsAKgB8AHoAfQAqAHsAfQB7AHkAfgB8ACoAfwAqAH0AfwB+ACoAgAB9AHkAgAB5AEAAgQB/AH0AgQB9AIAAggB+AH8AgwB/AIEAgwCCAH8APwCAAEAAPwBAAHYAhACBAIAAhACAAD8AhQCDAIEAhQCBAIQAhgA/AHYAhgB2ADYAhwCEAD8AhwA/AIYAOgCFAIQAOgCEAIcANwCGADYANwA2ADUAiACHAIYAiACGADcAiQA6AIcAiQCHAIgANAA3ADUANAA1AHgAfAA0AHgAOQA3ADQAOQCIADcAigA0AHwAigA5ADQAfgCKAHwAiwCIADkAiwCJAIgAjAA5AIoAjACLADkAjQCKAH4AjQCMAIoAggCNAH4AOACLAIwAjgCJAIsAOACOAIsAjgAgAIkAIAA6AIkAjwCMAI0AjwA4AIwAkACNAIIAkACPAI0APQCQAIIAPQCCAIMAkQCPAJAAkgCQAD0AkgCRAJAAPgA9AIMAPgCDAIUAPACSAD0APAA9AD4AAACRAJIAHgCSADwAHgAAAJIABwAeADwAAAAaAJEAHgAaAAAAHwAeAAcAHwAaAB4ABwA8AJMAkwA8AD4AHwAHAJMAlAA+AIUAkwA+AJQAlACFADoAIACUADoAlQCTAJQAlQCUACAAHwCTAJUACQAfAJUADQCVACAACQCVAA0ADQAgAI4AGQAfAAkAGQAJAA0AGgAfABkAlgANAI4AGQANAJYAlgCOADgAGgAZAAEAAQAZAJYAGgABAJcAAQCWAJcAlwCWADgAGgCXAJEAlwA4AI8AkQCXAI8A"),
+"lods": [0.00355303, PackedByteArray("BgAiAAMAIgAKAAMACAADAAoAIgAjAAoAIwAIAAoACwAjACIABgALACIACwAkACMAJAAIACMABgAlAAsAJQAkAAsAAwACAAYADAAlAAYAAgAMAAYADwADAAgAAwAPAAIAJAAQAAgAJQAmACQAJgAQACQADAAnACUAJwAmACUADwAIAAQAEAAEAAgABAASAA8AEgARAA8AAgAPABEAFAASAAQAEAAUAAQAEgAoABEAKAACABEAFAApABIAKQAoABIAEAAWABQAFgApABQAFQAoACkAFgAVACkAEwACACgAFQATACgAEwAqAAIAKgAMAAIAKwATABUAFgArABUAFwATACsALAArABYALAAXACsALQAWABAALgATABcALAAuABcADgAtABAADgAQACYALwAWAC0ADgAvAC0ALwAsABYAJwAOACYAMAAsAC8AMQAvAA4AMQAwAC8AJwAxAA4AIQAsADAAMQAhADAAHAAuACwAIQAcACwABQAhADEAMgAxACcAMgAFADEAGAAyACcAGAAnAAwAMgAzAAUAMwAhAAUAGAA0ADIANAAzADIAKgAYAAwANQAhADMANAA1ADMANQA2ACEANgAcACEANAA3ADUANwA2ADUAOAA0ABgAKgA4ABgAOQA3ADQAOAA5ADQANwA6ADYAOgAcADYAOQAgADcAIAA6ADcAOAANADkADQAgADkAAQA4ACoADQAfACAAHwA6ACAAGQANADgAAQAZADgAGQAJAA0ACQAfAA0AGQAfAAkAGgAZAAEAGgAfABkAOwABACoAGgABADsAOwAqABMAHwAaAB4AHgAaAAAAHwAeAAcAHwAHADoAHgAAADwABwAeADwAAAAaAD0APAAAAD0APQAaADsABwA8AD4APAA9AD4ABwA+ADoAOgA+AD8APgA9AD8AOgA/ABwAPwA9AEAAPQA7AEAAPwBAABwAQAA7AEEAHABAAEEAQQA7AB0AHABBAB0AHQA7ABsAHAAdABsAGwA7ABMAHAAbAC4AGwATAC4A"), 0.00473737, PackedByteArray("AwACAAYABgALAAMAAgAMAAYADAALAAYACwAKAAMADAANAAsACwAOAAoADQAOAAsACAADAAoADgAIAAoADwADAAgAAwAPAAIADgAQAAgAAgAPABEADwAIAAQAEAAEAAgAEgARAA8ABAASAA8AEwACABEAEgATABEAFAASAAQAEAAUAAQAFAAVABIAFQATABIAEAAWABQAFgAVABQAFwATABUAFgAXABUAEwABAAIAAQAMAAIAAQAYAAwAGAANAAwAAQAZABgAGQANABgAGgABABMAGgAZAAEAGwATABcAFgAbABcAGwAaABMAHAAbABYAHQAaABsAHAAdABsAAAAaAB0AHAAAAB0AHgAaAAAAHgAAABwAGgAfABkAHwAaAB4AGQAfAAkAGQAJAA0ACQAfAA0ADQAfACAAHwAeAAcABwAeABwAHwAHACAADQAgAAUAIAAHAAUADQAFAA4ABwAcACEABQAHACEABQAhAA4AIQAcABYADgAhABAAIQAWABAA"), 3.37972, PackedByteArray("AwACAAYAAgABAAYAAQADAAYAAAABAAIABAAAAAIAAAAHAAEABwAAAAQAAgAIAAQABwAEAAgAAgADAAgAAQAHAAkAAQAJAAMACQAHAAMAAwAHAAoABwAIAAoACAADAAoA"), 4.97835, PackedByteArray("AgADAAQABQAEAAMABAAAAAIABQAAAAQAAQADAAIAAQAFAAMAAAABAAIAAQAAAAUA"), 7.89569, PackedByteArray("AAABAAIAAgABAAMAAQAAAAMAAwAAAAIA")],
+"name": "MatTower",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 152,
+"vertex_data": PackedByteArray("AAAAAAS1AAD6SgAAAAAAAPpK//8AAAAA//////pKAAD6Sv////8AAP//xnEEtQAABLX//wAAAAAEtQAA//8AAAS1/////wAA//8AAPpKAAD/////BLUAAP//jeP6SgAABLVxnAAAAAD//zgO+koAAP//cZwEtQAAAAD//wS1AAAEteK4//8AAAAA///6SgAAAABU1QS1AAAAADiO+koAAPpKVNX//wAAAADiuAS1AAD6Sqqq//8AAAAAcZwEtQAABLWNYwAAAAAEtQAAAAAAAAAAAAD6SgAAAAD/fwS1AAD6So1j//8AAAAAxnEEtQAA+koAAP//AAD//wAABLUAAP//cRwEtQAABLWNY///AAD//8bx+koAAP//xvEEtQAA//+N4wS1AAD//+K4+koAAP//4rgEtQAA////f/pKAAAAAFTV+koAAAAAG8cEtQAA+kocRwAAAAAAAKqqBLUAAPpKOI7//wAABLWqqv//AAAAADiOBLUAAAS1cZz//wAABLU4jv//AAD///9/BLUAAP//xnH6SgAA//+NYwS1AAD//xxH+koAAP//VVUEtQAABLVVVf//AAD//xxHBLUAAAS1cRwAAAAA///jOPpKAAAEtaoq//8AAAAAjWP6SgAA+ko4Dv//AAAAAHEcBLUAAPpKcRz//wAA+kocR///AAAAAFVVBLUAAAAAjWMEtQAA+krG8QAAAAAEtcbxAAAAAAAAxvH6SgAA+kqN4wAAAAAAAMbxBLUAAAAAjeP6SgAAAACN4wS1AAD6Ssbx//8AAPpKjeP//wAABLXG8f//AAAEtY3j//8AAAS1jeMAAAAA//9U1fpKAAD//1TVBLUAAAS1VNX//wAABLVU1QAAAAD6SlTVAAAAAAS1G8cAAAAA+kobxwAAAAAAABvH+koAAPpKG8f//wAA+kriuP//AAAEtRvH//8AAAAA4rj6SgAA//8bxwS1AAD6SuK4AAAAAP//G8f6SgAABLXiuAAAAAD//6qq+koAAAS1qqoAAAAA+kqpqgAAAAAAAKqq+koAAPpKcZwAAAAAAABxnPpKAAD6SnGc//8AAP//qqoEtQAA//9xnPpKAAD//ziOBLUAAP//OI76SgAABLU4jgAAAAD6SjiOAAAAAPpK/38AAAAAAAD/f/pKAAAEtf9/AAAAAPpKxnEAAAAABLXGcQAAAAAEtf9///8AAPpK/3///wAABLXGcf//AAD6SsZx//8AAAAAxnH6SgAA+kqNYwAAAAD6SlVV//8AAP//jWP6SgAA//9VVfpKAAAAAFVV+koAAAS1VVUAAAAA+kpVVQAAAAAEtRxHAAAAAAAAHEf6SgAA+krjOAAAAAAAAOM4+koAAAAAHEcEtQAAAADjOAS1AAAAAKoq+koAAAAAqioEtQAA+krjOP//AAD6Sqoq//8AAAS1HEf//wAABLXjOP//AAD//+M4BLUAAP//qioEtQAABLXjOAAAAAD//6oq+koAAAS1qioAAAAA+kqqKgAAAAD//3Ec+koAAPpKcRwAAAAAAABxHPpKAAAAADgO+koAAAAAOA4EtQAABLU4Dv//AAAEtXEc//8AAP//OA4EtQAABLU4DgAAAAD6SjgOAAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_d2q8y"]
+resource_name = "towers_Cylinder_002"
+_surfaces = [{
+"aabb": AABB(-4.6194, 0, -4.6194, 9.2388, 25, 9.2388),
+"attribute_data": PackedByteArray("/z//fwAA/38AAAAA/78AAP///3///wAA/z+OgnB9/7+OFHDr/18AAP+fHEdxa42U/z9v/XFrcOv/v46C/79v/W/9/7+Ogv+//3//f/9/AAD/nwAA/7//f//fAACPAv+/jhSNlI2UjZRw642UcOtw642UcOv/H/9//x/jOP8fAAD/P1UV/z8AAP8/jiP/X1UV/z/GMf9/jiP/X6oq/z//P/8/HEf/XzhO/1//f/9/OE7/n8Yx/5/Gcf+f/3//v+N4/784Dv/f/3//3zhO/9/GMf+/HAf/nxwH/584Dv+/jiP/n44j//9xXP+//z//38Zx/79xXP+/HEf/n/8//3+qKv9/xjH/f+M4/1/jOP+fOE7/n1RV/39UVf+fcVz/v41j/3+qav9fxnH/X3Fc/1/jeP8/xnH/P1RV/x84TgAAcVz/PzhO/z/jOP8/qir/H1UV/z9xHP//HAf/3xwH//84Dv/fOA7//1UV/99VFf//cRz/33Ec//+OI//fjiP//6oq/9+qKv//xjH//+M4/9/jOP///z//3/8///8cR//fHEf//zhO//9UVf/fVFX/33Fc//+NY//fjWP//6pq/9+qav//xnH//+N4/9/jeP/fHAf/3wAA/984Dv/fVRX/v1UV/99xHP+/cRz/344j/9+qKv+/qir/38Yx/7/GMf/f4zj/v+M4/9//P//fHEf/3zhO/784Tv/fVFX/v1RV/99xXP/fjWP/36pq/7+qav/fxnH/v8Zx/9/jeP/f/3//vxwH/58AAP+/AAD/nxwH/784Dv+fOA7/v1UV/59VFf+/cRz/n3Ec/7+OI/+fjiP/v6oq/5+qKv+/xjH/n8Yx/7/jOP+f4zj/v/8//5//P/+/HEf/nxxH/784Tv+fOE7/v1RV/59UVf+/cVz/n3Fc/7+NY/+fjWP/v6pq/5+qav+/xnH/n8Zx/7/jeP+f43j/v/9//5//f/9/AAD/fxwH/384Dv+fVRX/f1UV/59xHP9/cRz/f44j/5+qKv9/qir/f8Yx/5/jOP9/4zj/f/8//38cR/9/OE7/f1RV/39xXP+fjWP/f41j/5+qav9/qmr/f8Zx/5/jeP9/43j/f/9//38cB/9fHAf/fzgO/184Dv9/VRX/f3Ec/19xHP9fjiP/X8Yx/3//P/9f/z//fxxH/18cR/9fVFX/f3Fc/3+NY/9fjWP/X6pq/3/Gcf9/43j/XxwH/18AAP8/HAf/XzgO/z84Dv9fVRX/X3Ec/1+OI/9fqir/X8Yx/1/jOP9f/z//XxxH/184Tv9fVFX/X3Fc/z9xXP9fjWP/P41j/1+qav8/qmr/X8Zx/1/jeP8/43j/X/9//z8cB/8fAAD/PwAA/x8cB/8/OA7/HzgO/z9VFf8fVRX/P3Ec/x9xHP8/jiP/H44j/z+qKv8fqir/P8Yx/x/GMf8/4zj/H+M4/z//P/8f/z//PxxH/x8cR/8/OE7/HzhO/z9UVf8fVFX/P3Fc/x9xXP8/jWP/H41j/z+qav8fqmr/P8Zx/x/Gcf8/43j/H+N4/z//f/8f/3//HxwHAAAcB/8fOA4AADgOAABVFf8fcRwAAHEc/x+OIwAAjiP/H6oqAACqKv8fxjEAAMYxAADjOP8f/z8AAP8//x8cRwAAHEcAADhO/x9UVQAAVFX/H3Fc/x+NYwAAjWP/H6pqAACqav8fxnEAAMZx/x/jeAAA43g="),
+"format": 34896613399,
+"index_count": 900,
+"index_data": PackedByteArray("VQAWAAUAVQBWABYAVwBWAFUAVwBYAFYAWQBYAFcAWQBaAFgAWwBaAFkAWwBcAFoAXQBcAFsAXQBeAFwAXwBeAF0AXwBgAF4AYQBgAF8AYQAzAGAAYgAzAGEAYgBjADMAZABjAGIAZABlAGMAZgBlAGQAZgBnAGUAaABnAGYAaAAyAGcAaQAyAGgAaQBqADIAOQBqAGkAOQBrAGoAbABrADkAbABtAGsAbgBtAGwAbgBvAG0AcABvAG4AcAA7AG8AcQA7AHAAcQByADsABAByAHEABAAxAHIAcwADAHQAcwA0AAMAdQA0AHMAdQAwADQAdgAwAHUAdgB3ADAAeAB3AHYAeAB5AHcAegB5AHgAegA3AHkAewA3AHoAewB8ADcAfQB8AHsAfQB+AHwAfwB+AH0AfwCAAH4AgQCAAH8AgQA6AIAAggA6AIEAggA9ADoAgwA9AIIAgwCEAD0AhQCEAIMAhQCGAIQAhwCGAIUAhwA8AIYAiAA8AIcAiABHADwAiQBHAIgAiQCKAEcAiwCKAIkAiwCMAIoAjQCMAIsAjQAvAIwAjgAvAI0AjgAVAC8AjwCQAJEAjwCSAJAAkwCSAI8AkwCUAJIAlQCUAJMAlQCWAJQAlwCWAJUAlwCYAJYAmQCYAJcAmQCaAJgAmwCaAJkAmwCcAJoAnQCcAJsAnQCeAJwAnwCeAJ0AnwCgAJ4AoQCgAJ8AoQCiAKAAowCiAKEAowCkAKIApQCkAKMApQCmAKQApwCmAKUApwCoAKYAqQCoAKcAqQCqAKgAqwCqAKkAqwCsAKoArQCsAKsArQCuAKwArwCuAK0ArwCwAK4AsQCwAK8AsQCyALAAswCyALEAswC0ALIANQC1ABQANQC2ALUANgC2ADUANgC3ALYAuAC3ADYAuAC5ALcAugC5ALgAugC7ALkAOAC7ALoAOAC8ALsAvQC8ADgAvQC+ALwALAC+AL0ALAC/AL4AwAC/ACwAwADBAL8APgDBAMAAPgDCAMEACgDCAD4ACgDDAMIAQwDDAAoAQwDEAMMARADEAEMARADFAMQARgDFAEQARgDGAMUAxwDGAEYAxwDIAMYAyQDIAMcAyQDKAMgALQDKAMkALQDLAMoAzADLAC0AzADNAMsALgDNAMwALgDOAM0AzwAJABMAzwDQAAkA0QDQAM8A0QDSANAA0wDSANEA0wAjANIA1AAjANMA1ADVACMAJQDVANQAJQDWANUAPwDWACUAPwAmANYAQAAmAD8AQADXACYAQQDXAEAAQQBCANcA2ABCAEEA2ADZAEIA2gDZANgA2gDbANkAKwDbANoAKwApANsARQApACsARQDcACkA3QDcAEUA3QBKANwA3gBKAN0A3gDfAEoASADfAN4ASADgAN8A4QDgAEgA4QBJAOAA4gBJAOEA4gBLAEkAEgBLAOIAEgAqAEsA4wAhAOQA4wDlACEA5gDlAOMA5gDnAOUA6ADnAOYA6AAgAOcA6QAgAOgA6QBUACAA6gBUAOkA6gAiAFQA6wAiAOoA6wBSACIA7ABSAOsA7AAkAFIA7QAkAOwA7QBRACQA7gBRAO0A7gAnAFEA7wAnAO4A7wAoACcA8AAoAO8A8ABQACgA8QBQAPAA8QBNAFAA8gBNAPEA8gDzAE0A9ADzAPIA9AD1APMA9gD1APQA9gD3APUA+AD3APYA+ABMAPcA+QBMAPgA+QD6AEwA+wD6APkA+wAAAPoABwAGAAsABwAXAAYABgAXABgAFwAHAAwADAAHAA0AFwAMAAgA/AD9AP4A/AD/AP0AAAH/APwAAAEBAf8AAgEBAQABAgEDAQEBBAEDAQIBBAEFAQMBBgEFAQQBBgEHAQUBCAEHAQYBCAEJAQcBCgEJAQgBCgELAQkBDAELAQoBDAENAQsBDgENAQwBDgEPAQ0BEAEPAQ4BEAERAQ8BEgERARABEgETAREBFAETARIBFAEVARMBFgEVARQBFgEXARUBGAEXARYBGAEZARcBGgEZARgBGgEbARkBHAEbARoBHAEdARsBHgEdARwBHgEfAR0BIAEfAR4BIAEhAR8BIgECAB8AIgEjAQIAJAEjASIBJAElASMBUwAlASQBUwAmASUBJwEmAVMAJwEoASYBKQEoAScBKQEqASgBKwEqASkBKwEsASoBLQEsASsBLQEuASwBHgAuAS0BHgAvAS4BMAEvAR4AMAExAS8BMgExATABMgEzATEBTgAzATIBTgA0ATMBNQE0AU4ANQE2ATQBNwE2ATUBNwFPADYBOAFPADcBOAE5AU8AOgE5ATgBOgE7ATkBPAE7AToBPAE9ATsBPgE9ATwBPgE/AT0BHQA/AT4BHQABAD8BGQAaAA4AGQAbABoAGgAbABAAGwAZABwAHAAZABEAGwAcAA8A"),
+"lods": [0.00355303, PackedByteArray("FgA0AAMANAAUAAMANAA1ABQANQATABQAFgAwADQAMAA1ADQANgATADUAMAA2ADUANgAlABMAJQAJABMANwA2ADAAFgA3ADAANwA4ADYAOAAlADYAMwA3ABYABQAzABYAOQAzAAUAMwA6ADcAOgA4ADcAOQAyADMAMgA6ADMAOQA7ADIABAA7ADkABAAxADsAOwA8ADIAOgAsADgALAAlADgAMgA9ADoAMgA8AD0AOgA+ACwAPQA+ADoALAA/ACUALABAAD8APgBAACwAPwAmACUAQAAmAD8APgBBAEAAPQAKAD4AQQBCAEAAQABCACYAPgArAEEACgArAD4AKwBCAEEAPQBDAAoAQwArAAoAPABDAD0ARAArAEMAPABEAEMARABFACsAPABGAEQARgBFAEQARwBGADwAOwBHADwARgBIAEUARQApACsASAApAEUAKwApAEIAOwAvAEcAMQAvADsAMQAVAC8AFQAuAC8ALwAtAEcARwAtAEYALwAuAC0ALQBIAEYALgBIAC0ALgASAEgAEgBJAEgASABJAEoASABKACkAEgBLAEkAEgAqAEsAKgAAAEsASwBMAEkASwAAAEwASQBMAEoAAAAdAEwASgBMAE0ASgBNACkATAAdAE4ATABOAE0AHQABAE4ATgABAE8ATQBOAFAAKQBNAFAAUABOACgAKQBQACgATgBPAB4AKABOACcAKQAoACcAJwBOAB4AKQAnAFEAJwAeAFEAKQBRAEIAHgBPAAIAQgBRACQAUQAeACQAQgAkAFIAJAAeAFIAQgBSACYAHgACAFMAUgAeACIAJgBSACIAIgAeAFMAUwACAB8AJgAiAFQAIgBTAFQAJgBUACMAJQAmACMAJQAjAAkAIwBUACAAVABTACAAIwAgAAkAIABTAB8ACQAgACEAIAAfACEABwAGAAsABwAXAAYABgAXABgAFwAHAAwADAAHAA0AFwAMAAgAGQAaAA4AGQAbABoAGgAbABAAGwAZABwAHAAZABEAGwAcAA8A"), 0.00473737, PackedByteArray("BwAGAAsABwAXAAYABgAXABgAFwAHAAwADAAHAA0AFwAMAAgAGQAaAA4AGQAbABoAGgAbABAAGwAZABwAHAAZABEAGwAcAA8AHQABAB4AHgABAAIAHgACAB8AIAAeAB8AIAAfACEACQAgACEAIgAeACAAIwAgAAkAIwAiACAAJAAeACIAJQAjAAkAJgAiACMAJgAkACIAJQAmACMAJQAJABMAJgAnACQAJwAeACQAJwAdAB4AKAAdACcAAAAdACgAKQAoACcAKQAAACgAKQAnACYAKgAAACkAEgAqACkAKwApACYAEgApACsAKwAmACUALAAlABMALAArACUALAATABQACgASACsACgArACwALQASAAoALgASAC0ALwAtAAoALwAuAC0ALwAKACwAFQAuAC8AMAAsABQALwAsADAAMAAUAAMAMQAVAC8AFgAwAAMAMQAvADIABAAxADIAMwAvADAAMwAwABYAMgAvADMABAAyADMABQAzABYABAAzAAUA"), 3.37972, PackedByteArray("BwAGAAsABgAHAAwADAAHAA0ABgAMAAgADgAPABAAEQAPAA4AAAABAAIACQAAAAIAEgAAAAkAEgAJABMAEgATABQAAwASABQAFQASAAMABAAVAAMABAADABYABQAEABYA"), 4.97835, PackedByteArray("BgAHAAgAAAABAAIACQAAAAIACgAAAAkABAAAAAoACgAJAAMABAAKAAMABAADAAUA"), 7.89569, PackedByteArray("AAABAAIAAwAAAAIABAAAAAMABQAEAAMA")],
+"material": SubResource("StandardMaterial3D_utpsq"),
+"name": "MatTower",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 320,
+"vertex_data": PackedByteArray("AAAAAAS1/5/6SgAAAAD/3/pK//8AAP/f//////pK/9/6SgAAAAD///pK//8AAP//+kr//wAAjMH/////+kqMwfpK/////4zB+kr/////AID//8ZxBLX/nwS1//8AAIzBBLX/////jMH/////BLWMwfpKAAAAAHI+BLUAAP//cj7//wAA+kpyPgAAAAAEtXI+BLUAAP//AIAEtf////8AgP////8Etf+f//8AAPpK/98Etf//AAD//wAA//8EtYzBAAD///pKjMEAAAAA+kpyPgS1AAAAAHI+//8AAAS1cj76SgAA//9yPgAAAAD6Sv/fAAA4jvpK/98AAP//+kr/3wAAVNUEtf+fAAD//wS1/58AAOK4BLX/n/pKVNX//wCAAABxnAS1/58EteK4//8AgPpKqqr//wCAAAD/fwS1/58AAMZxBLX/n/pKjWP//wCA+koAAP//AIAEtY1j//8AgP//cZwEtf+f//9xHAS1/5///wAABLX/n///OA76Sv/f//+N4/pK/98EtQAAAAD//wS1jWMAAP//BLVxnAAA/////8bx+kr/3///xvEEtf+f//+N4wS1/5///+K4+kr/3///4rgEtf+f+kocRwAA//////9/+kr/3wS1cRwAAP////8cR/pK/9///8Zx+kr/3////38Etf+fBLWqqv//AIAEtXGc//8AgAS1OI7//wCA+ko4jv//AID//41jBLX/n///VVUEtf+fBLVVVf//AID//xxHBLX/n///4zj6Sv/fBLWqKv//AID6SnEc//8AgPpKHEf//wCA+ko4Dv//AIAAAHEcBLX/nwAAVVUEtf+fAACNY/pK/9/6ShxHAAD/3wAAjWMEtf+fAAA4jgS1/58AAKqqBLX/nwAAVNX6Sv/fAAAbxwS1/5/6SsbxAAD//wS1xvEAAP//+kqN4wAA//8EtY3jAAD///pKVNUAAP//BLVU1QAA///6ShvHAAD//wS1G8cAAP//+kriuAAA//8EteK4AAD///pKqaoAAP//BLWqqgAA///6SnGcAAD///pKOI4AAP//BLU4jgAA///6Sv9/AAD//wS1/38AAP//+krGcQAA//8EtcZxAAD///pKjWMAAP//+kpVVQAA//8EtVVVAAD//wS1HEcAAP//+krjOAAA//8EteM4AAD///pKqioAAP//BLWqKgAA///6SnEcAAD///pKOA4AAP//BLU4DgAA//8EtcbxAAD/3wS1//8AAP/fBLWN4wAA/98EtVTVAAD/3///VNX6Sv/fBLUbxwAA/9///xvH+kr/3wS14rgAAP/fBLWqqgAA/9///6qq+kr/3wS1cZwAAP/f//9xnPpK/98EtTiOAAD/3///OI76Sv/fBLX/fwAA/98EtcZxAAD/3wS1jWMAAP/f//+NY/pK/98EtVVVAAD/3///VVX6Sv/fBLUcRwAA/98EteM4AAD/3wS1qioAAP/f//+qKvpK/98EtXEcAAD/3///cRz6Sv/fBLU4DgAA/98EtQAAAAD/3///xvH6Sv+//////wS1/7//////+kr/v///xvEEtf+///+N4/pK/7///43jBLX/v///VNX6Sv+///9U1QS1/7///xvH+kr/v///G8cEtf+////iuPpK/7///+K4BLX/v///qqr6Sv+///+qqgS1/7///3Gc+kr/v///cZwEtf+///84jvpK/7///ziOBLX/v////3/6Sv+/////fwS1/7///8Zx+kr/v///xnEEtf+///+NY/pK/7///41jBLX/v///VVX6Sv+///9VVQS1/7///xxH+kr/v///HEcEtf+////jOPpK/7///+M4BLX/v///qir6Sv+///+qKgS1/7///3Ec+kr/v///cRwEtf+///84DvpK/7///zgOBLX/v///AAD6Sv+///8AAAS1/78Etf//////nwS1xvH///+fBLWN4////5///1TVBLX/nwS1VNX///+f//8bxwS1/58EtRvH////nwS14rj///+f//+qqgS1/58Etaqq////nwS1cZz///+f//84jgS1/58EtTiO////nwS1/3////+fBLXGcf///58EtY1j////nwS1VVX///+fBLUcR////5///+M4BLX/nwS14zj///+f//+qKgS1/58Etaoq////nwS1cRz///+f//84DgS1/58EtTgO////nwS1AAD///+fBLXG8f//AID6Ssbx//8AgAS1jeP//wCA+kqN4///AIAEtVTV//8AgAS1G8f//wCA+kobx///AID6SuK4//8AgPpKcZz//wCABLX/f///AID6Sv9///8AgAS1xnH//wCA+krGcf//AID6SlVV//8AgAS1HEf//wCABLXjOP//AID6SuM4//8AgPpKqir//wCABLVxHP//AIAEtTgO//8AgPpKxvH///+f+kr//////58AAMbxBLX/n/pKjeP///+fAACN4wS1/5/6SlTV////n/pKG8f///+f+kriuP///5/6Sqqq////n/pKcZz///+f+ko4jv///5/6Sv9/////n/pKxnH///+f+kqNY////5/6SlVV////n/pKHEf///+fAAAcRwS1/5/6SuM4////nwAA4zgEtf+f+kqqKv///58AAKoqBLX/n/pKcRz///+f+ko4Dv///58AADgOBLX/n/pKAAD///+fAADG8QS1/78AAP//+kr/vwAA//8Etf+/AADG8fpK/78AAI3jBLX/vwAAjeP6Sv+/AABU1QS1/78AAFTV+kr/vwAAG8cEtf+/AAAbx/pK/78AAOK4BLX/vwAA4rj6Sv+/AACqqgS1/78AAKqq+kr/vwAAcZwEtf+/AABxnPpK/78AADiOBLX/vwAAOI76Sv+/AAD/fwS1/78AAP9/+kr/vwAAxnEEtf+/AADGcfpK/78AAI1jBLX/vwAAjWP6Sv+/AABVVQS1/78AAFVV+kr/vwAAHEcEtf+/AAAcR/pK/78AAOM4BLX/vwAA4zj6Sv+/AACqKgS1/78AAKoq+kr/vwAAcRwEtf+/AABxHPpK/78AADgOBLX/vwAAOA76Sv+/AAAAAAS1/78AAAAA+kr/vwAAxvH6Sv/f+krG8QAA/98AAI3j+kr/3/pKjeMAAP/f+kpU1QAA/98AABvH+kr/3/pKG8cAAP/fAADiuPpK/9/6SuK4AAD/3wAAqqr6Sv/f+kqpqgAA/98AAHGc+kr/3/pKcZwAAP/f+ko4jgAA/98AAP9/+kr/3/pK/38AAP/fAADGcfpK/9/6SsZxAAD/3/pKjWMAAP/fAABVVfpK/9/6SlVVAAD/3wAAHEf6Sv/fAADjOPpK/9/6SuM4AAD/3wAAqir6Sv/f+kqqKgAA/98AAHEc+kr/3/pKcRwAAP/fAAA4DvpK/9/6SjgOAAD/3/9/////f////3////9/AAD/f////3///8jtkVvI7ZFbyO2RW/9/////fwAAyO2RW8jtkVvI7ZFbbSTIbW0kyG1tJMhtbSTIbf9/////f////38AAP9/AAD/f///yO2RW8jtkVttJMhtbSTIbW0kyG1tJMht/3////9//v//f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////38AAP9/AAD/fwAA/38AAP9/AAD/f////3/+//9//v//fwAA/38AAP9/AAD/fwAA/38AAP9//v//fwAA/3////9/AAD/fwAA/38AAP9/////f////3////9/////fwAA/38AAP9/////fwAA/38AAP9/////f////3////9/////f////3////9/////f/7//3////9/////f////3////9/////f////3////9/////f/7//3/+//9//v//f/7//3/+//9//v//f/7//3/+//9//v//f/7//3/+//9//v//f/7//3/+//9//v//f////3////9//v//f/7//3/+//9//v//f/7//3/+//9//v//f/7//3////9/////fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9//v//f/7//3/+//9//v//f/7//3/+//9/////f////3/+//9//v//f/7//3/+//9//v//f/7//3/+//9//v//f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9//v//f/7//3/+//9//v//f/7//3/+//9//v//f/7//3/+//9//v//f/7//3/+//9//v//f/7//3/+//9//v//f////3/+//9//v//f/7//3/+//9//v//f/7//3/+//9//v//f/7//3////9/////f///")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_52r1a")
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_bnjcb"]
+points = PackedVector3Array(-4.6194, 0, -1.9136, -1.9136, 0, -4.6194, -4.6194, 0, 1.91269, -4.6194, 25, -1.9136, 1.91269, 0, -4.6194, -1.9136, 25, -4.6194, -1.9136, 0, 4.6194, -4.6194, 25, 1.91269, 4.6194, 0, -1.9136, 1.91269, 25, -4.6194, 1.91269, 0, 4.6194, -1.9136, 25, 4.6194, 4.6194, 0, 1.91269, 4.6194, 25, -1.9136, 1.91269, 25, 4.6194, 4.6194, 25, 1.91269)
+
+[node name="Towers" type="Node3D"]
+
+[node name="towers" parent="." instance=ExtResource("1_l5t80")]
+visible = false
+metadata/run = false
+
+[node name="towers_Imported" type="Node3D" parent="."]
+metadata/run = true
+
+[node name="TowerMain" type="Node3D" parent="towers_Imported"]
+
+[node name="StaticBody3D_Platform_001" type="StaticBody3D" parent="towers_Imported/TowerMain"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.26542, 5.05149, -3.2674)
+
+[node name="Platform_001" type="MeshInstance3D" parent="towers_Imported/TowerMain/StaticBody3D_Platform_001"]
+transform = Transform3D(2.8696e-08, -0.707107, -0.707107, 1, -4.37114e-08, 8.42937e-08, -9.05133e-08, -0.707107, 0.707107, 0, 0, 0)
+mesh = SubResource("ArrayMesh_ik76h")
+skeleton = NodePath("")
+surface_material_override/0 = ExtResource("2_1i0u3")
+metadata/extras = {
+"center_x": -0.353553,
+"center_y": 1.19209e-07,
+"center_z": 0.353553,
+"collision": "box",
+"material_0": "res://assets/level/MatPlatform.tres",
+"size_x": "0.2778",
+"size_y": "1.0",
+"size_z": "0.7654",
+"tissue": {},
+"tissue_to_curve": {
+"object": {}
+}
+}
+metadata/tissue = "{  }"
+metadata/tissue_to_curve = "{ \"object\": {  } }"
+metadata/center_x = "-0.35355338454247"
+metadata/center_z = "0.35355328023434"
+metadata/center_y = "0.00000011920929"
+metadata/material_0 = "res://assets/level/MatPlatform.tres"
+metadata/collision = "box"
+metadata/size_x = "0.2778"
+metadata/size_z = "0.7654"
+metadata/size_y = "1.0"
+
+[node name="CollisionShape3D_Platform_001" type="CollisionShape3D" parent="towers_Imported/TowerMain/StaticBody3D_Platform_001"]
+transform = Transform3D(2.8696e-08, -0.707107, -0.707107, 1, -4.37114e-08, 8.42937e-08, -9.05133e-08, -0.707107, 0.707107, -0.353553, 1.19209e-07, -0.353553)
+shape = SubResource("BoxShape3D_l5t80")
+
+[node name="StaticBody3D_Platform_002" type="StaticBody3D" parent="towers_Imported/TowerMain"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.61939, 7.60502, -0.052404)
+
+[node name="Platform_002" type="MeshInstance3D" parent="towers_Imported/TowerMain/StaticBody3D_Platform_002"]
+transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, 0, 0, 0)
+mesh = SubResource("ArrayMesh_ik76h")
+skeleton = NodePath("")
+surface_material_override/0 = ExtResource("2_1i0u3")
+metadata/extras = {
+"center_x": -0.5,
+"center_y": 1.19209e-07,
+"center_z": -1.49012e-08,
+"collision": "simple",
+"material_0": "res://assets/level/MatPlatform.tres",
+"tissue": {},
+"tissue_to_curve": {
+"object": {}
+}
+}
+metadata/tissue = "{  }"
+metadata/tissue_to_curve = "{ \"object\": {  } }"
+metadata/center_x = "-0.49999991059303"
+metadata/center_z = "-0.00000001490116"
+metadata/center_y = "0.00000011920929"
+metadata/material_0 = "res://assets/level/MatPlatform.tres"
+metadata/collision = "simple"
+
+[node name="CollisionShape3D_Platform_002" type="CollisionShape3D" parent="towers_Imported/TowerMain/StaticBody3D_Platform_002"]
+transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_1i0u3")
+
+[node name="StaticBody3D_Platform_003" type="StaticBody3D" parent="towers_Imported/TowerMain"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.27092, 10.1585, 3.2619)
+
+[node name="Platform_003" type="MeshInstance3D" parent="towers_Imported/TowerMain/StaticBody3D_Platform_003"]
+transform = Transform3D(9.80886e-08, -0.707107, 0.707107, 1, 7.54979e-08, -6.32203e-08, -8.68159e-09, 0.707107, 0.707107, 0, 0, 0)
+mesh = SubResource("ArrayMesh_ik76h")
+skeleton = NodePath("")
+surface_material_override/0 = ExtResource("2_1i0u3")
+metadata/extras = {
+"center_x": -0.353553,
+"center_y": 5.96046e-08,
+"center_z": -0.353553,
+"collision": "simple",
+"material_0": "res://assets/level/MatPlatform.tres",
+"tissue": {},
+"tissue_to_curve": {
+"object": {}
+}
+}
+metadata/tissue = "{  }"
+metadata/tissue_to_curve = "{ \"object\": {  } }"
+metadata/center_x = "-0.35355335474014"
+metadata/center_z = "-0.3535533696413"
+metadata/center_y = "0.00000005960464"
+metadata/material_0 = "res://assets/level/MatPlatform.tres"
+metadata/collision = "simple"
+
+[node name="CollisionShape3D_Platform_003" type="CollisionShape3D" parent="towers_Imported/TowerMain/StaticBody3D_Platform_003"]
+transform = Transform3D(9.80886e-08, -0.707107, 0.707107, 1, 7.54979e-08, -6.32203e-08, -8.68159e-09, 0.707107, 0.707107, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_2kn40")
+
+[node name="StaticBody3D_Platform_004" type="StaticBody3D" parent="towers_Imported/TowerMain"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0098902, 12.7121, 4.6194)
+
+[node name="Platform_004" type="MeshInstance3D" parent="towers_Imported/TowerMain/StaticBody3D_Platform_004"]
+transform = Transform3D(1.19209e-07, -7.54979e-08, 1, 1, -4.37114e-08, -1.19209e-07, 4.37114e-08, 1, 7.54979e-08, 0, 0, 0)
+mesh = SubResource("ArrayMesh_ik76h")
+skeleton = NodePath("")
+surface_material_override/0 = ExtResource("2_1i0u3")
+metadata/extras = {
+"center_x": -1.49012e-08,
+"center_y": 1.19209e-07,
+"center_z": -0.5,
+"collision": "simple",
+"material_0": "res://assets/level/MatPlatform.tres",
+"tissue": {},
+"tissue_to_curve": {
+"object": {}
+}
+}
+metadata/tissue = "{  }"
+metadata/tissue_to_curve = "{ \"object\": {  } }"
+metadata/center_x = "-0.00000001490116"
+metadata/center_z = "-0.49999991059303"
+metadata/center_y = "0.00000011920929"
+metadata/material_0 = "res://assets/level/MatPlatform.tres"
+metadata/collision = "simple"
+
+[node name="CollisionShape3D_Platform_004" type="CollisionShape3D" parent="towers_Imported/TowerMain/StaticBody3D_Platform_004"]
+transform = Transform3D(1.19209e-07, -7.54979e-08, 1, 1, -4.37114e-08, -1.19209e-07, 4.37114e-08, 1, 7.54979e-08, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_72yem")
+
+[node name="StaticBody3D_Platform_005" type="StaticBody3D" parent="towers_Imported/TowerMain"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.26965, 15.2656, 3.26316)
+
+[node name="Platform_005" type="MeshInstance3D" parent="towers_Imported/TowerMain/StaticBody3D_Platform_005"]
+transform = Transform3D(7.56121e-08, 0.707107, 0.707107, 1, -4.37114e-08, -6.32203e-08, -1.37949e-08, 0.707107, -0.707107, 0, 0, 0)
+mesh = SubResource("ArrayMesh_ik76h")
+skeleton = NodePath("")
+surface_material_override/0 = ExtResource("2_1i0u3")
+metadata/extras = {
+"center_x": 0.353553,
+"center_y": 0.0,
+"center_z": -0.353553,
+"collision": "simple",
+"material_0": "res://assets/level/MatPlatform.tres",
+"tissue": {},
+"tissue_to_curve": {
+"object": {}
+}
+}
+metadata/tissue = "{  }"
+metadata/tissue_to_curve = "{ \"object\": {  } }"
+metadata/center_x = "0.3535533696413"
+metadata/center_z = "-0.3535532951355"
+metadata/center_y = "0.0"
+metadata/material_0 = "res://assets/level/MatPlatform.tres"
+metadata/collision = "simple"
+
+[node name="CollisionShape3D_Platform_005" type="CollisionShape3D" parent="towers_Imported/TowerMain/StaticBody3D_Platform_005"]
+transform = Transform3D(7.56121e-08, 0.707107, 0.707107, 1, -4.37114e-08, -6.32203e-08, -1.37949e-08, 0.707107, -0.707107, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_o8oxy")
+
+[node name="StaticBody3D_Platform_006" type="StaticBody3D" parent="towers_Imported/TowerMain"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.6194, 17.8191, -0.00311652)
+
+[node name="Platform_006" type="MeshInstance3D" parent="towers_Imported/TowerMain/StaticBody3D_Platform_006"]
+transform = Transform3D(4.37114e-08, 1, -1.50996e-07, 1, -4.37114e-08, 4.37114e-08, 4.37114e-08, -1.50996e-07, -1, 0, 0, 0)
+mesh = SubResource("ArrayMesh_ik76h")
+skeleton = NodePath("")
+surface_material_override/0 = ExtResource("2_1i0u3")
+metadata/extras = {
+"center_x": 0.5,
+"center_y": 1.19209e-07,
+"center_z": 7.45058e-08,
+"collision": "simple",
+"material_0": "res://assets/level/MatPlatform.tres",
+"tissue": {},
+"tissue_to_curve": {
+"object": {}
+}
+}
+metadata/tissue = "{  }"
+metadata/tissue_to_curve = "{ \"object\": {  } }"
+metadata/center_x = "0.49999991059303"
+metadata/center_z = "0.00000007450581"
+metadata/center_y = "0.00000011920929"
+metadata/material_0 = "res://assets/level/MatPlatform.tres"
+metadata/collision = "simple"
+
+[node name="CollisionShape3D_Platform_006" type="CollisionShape3D" parent="towers_Imported/TowerMain/StaticBody3D_Platform_006"]
+transform = Transform3D(4.37114e-08, 1, -1.50996e-07, 1, -4.37114e-08, 4.37114e-08, 4.37114e-08, -1.50996e-07, -1, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_54on5")
+
+[node name="StaticBody3D_Platform_007" type="StaticBody3D" parent="towers_Imported/TowerMain"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.27305, 20.3727, -3.25976)
+
+[node name="Platform_007" type="MeshInstance3D" parent="towers_Imported/TowerMain/StaticBody3D_Platform_007"]
+transform = Transform3D(9.05133e-08, 0.707107, -0.707107, 1, -4.37114e-08, 8.42937e-08, 2.8696e-08, -0.707107, -0.707107, 0, 0, 0)
+mesh = SubResource("ArrayMesh_ik76h")
+skeleton = NodePath("")
+surface_material_override/0 = ExtResource("2_1i0u3")
+metadata/extras = {
+"center_x": 0.353553,
+"center_y": 1.19209e-07,
+"center_z": 0.353553,
+"collision": "simple",
+"material_0": "res://assets/level/MatPlatform.tres",
+"tissue": {},
+"tissue_to_curve": {
+"object": {}
+}
+}
+metadata/tissue = "{  }"
+metadata/tissue_to_curve = "{ \"object\": {  } }"
+metadata/center_x = "0.35355326533318"
+metadata/center_z = "0.35355339944363"
+metadata/center_y = "0.00000011920929"
+metadata/material_0 = "res://assets/level/MatPlatform.tres"
+metadata/collision = "simple"
+
+[node name="CollisionShape3D_Platform_007" type="CollisionShape3D" parent="towers_Imported/TowerMain/StaticBody3D_Platform_007"]
+transform = Transform3D(9.05133e-08, 0.707107, -0.707107, 1, -4.37114e-08, 8.42937e-08, 2.8696e-08, -0.707107, -0.707107, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_dpiio")
+
+[node name="StaticBody3D_Platform_008" type="StaticBody3D" parent="towers_Imported/TowerMain"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0072784, 22.9262, -4.6194)
+
+[node name="Platform_008" type="MeshInstance3D" parent="towers_Imported/TowerMain/StaticBody3D_Platform_008"]
+transform = Transform3D(-1.64203e-15, 4.37114e-08, -1, 1, -4.37114e-08, -3.55271e-15, -4.37114e-08, -1, -4.37114e-08, 0, 0, 0)
+mesh = SubResource("ArrayMesh_ik76h")
+skeleton = NodePath("")
+surface_material_override/0 = ExtResource("2_1i0u3")
+metadata/extras = {
+"center_x": -2.98023e-08,
+"center_y": 2.38419e-07,
+"center_z": 0.5,
+"collision": "simple",
+"material_0": "res://assets/level/MatPlatform.tres",
+"tissue": {},
+"tissue_to_curve": {
+"object": {}
+}
+}
+metadata/tissue = "{  }"
+metadata/tissue_to_curve = "{ \"object\": {  } }"
+metadata/center_x = "-0.00000002980232"
+metadata/center_z = "0.49999994039536"
+metadata/center_y = "0.00000023841858"
+metadata/material_0 = "res://assets/level/MatPlatform.tres"
+metadata/collision = "simple"
+
+[node name="CollisionShape3D_Platform_008" type="CollisionShape3D" parent="towers_Imported/TowerMain/StaticBody3D_Platform_008"]
+transform = Transform3D(-1.64203e-15, 4.37114e-08, -1, 1, -4.37114e-08, -3.55271e-15, -4.37114e-08, -1, -4.37114e-08, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_oju1i")
+
+[node name="StaticBody3D_Tower" type="StaticBody3D" parent="towers_Imported/TowerMain"]
+
+[node name="Tower" type="MeshInstance3D" parent="towers_Imported/TowerMain/StaticBody3D_Tower"]
+mesh = SubResource("ArrayMesh_d2q8y")
+skeleton = NodePath("")
+surface_material_override/0 = ExtResource("3_2kn40")
+metadata/extras = {
+"collision": "simple",
+"material_0": "res://assets/level/MatLevel.tres",
+"tissue": {}
+}
+metadata/tissue = "{  }"
+metadata/collision = "simple"
+metadata/material_0 = "res://assets/level/MatLevel.tres"
+
+[node name="CollisionShape3D_Tower" type="CollisionShape3D" parent="towers_Imported/TowerMain/StaticBody3D_Tower"]
+shape = SubResource("ConvexPolygonShape3D_bnjcb")
